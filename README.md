@@ -1,120 +1,149 @@
-# Hi there! 👋 I'm Tayyaba Awan
-
 <div align="center">
 
-### 💻 Computer Science Student | Aspiring Software Developer | Lifelong Learner
+# Hi 👋, I'm Tayyaba Awan
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=4000&color=00F7FF&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Python+Developer;C+%7C+C%2B%2B+Programmer;SQL+Database+Learner;Future+Software+Engineer;Always+Learning+New+Technologies" />
+
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="300"/>
+
+<p>
+<img src="https://komarev.com/ghpvc/?username=tayyabaawan731-droid&label=Profile+Views&color=0e75b6&style=for-the-badge" />
+</p>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+# 💫 About Me
 
-- 🎓 BS Computer Science Student at **National University, Islamabad**
-- 📚 Currently in **5th Semester**
-- 🌱 Learning Data Structures, Algorithms, Databases, and Software Development
-- 💡 Interested in Programming, Web Development, Database Systems, and AI
-- 🚀 Always eager to learn new technologies and improve my coding skills
-- 🎯 Goal: Become a skilled Software Engineer and contribute to open-source projects
+🎓 **BS Computer Science Student**
+
+🏫 National University, Islamabad
+
+📖 Currently in **5th Semester**
+
+🌱 Learning **Data Structures, Algorithms, Database Systems & Web Development**
+
+💻 Passionate about Programming and Problem Solving
+
+🚀 Future Software Engineer
+
+✨ I enjoy learning new technologies and building projects.
 
 ---
 
-## 🛠️ Languages & Technologies
+# 🚀 Tech Stack
 
-<p align="left">
+<p align="center">
 
 <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,mysql,git,github,vscode" />
 
 </p>
 
-### Programming Languages
+---
 
-- 🐍 Python
-- 💻 C
-- ⚡ C++
-- 🗄️ SQL
-- ⚙️ Assembly Language
-- 🌐 HTML
-- 🎨 CSS
+# 💻 Languages I Know
+
+🐍 Python
+
+⚡ C
+
+🚀 C++
+
+🗄 SQL
+
+⚙ Assembly Language
+
+🌐 HTML
+
+🎨 CSS
 
 ---
 
-## 📚 Currently Learning
+# 🌱 Currently Learning
 
 - Data Structures & Algorithms
 - Object-Oriented Programming
-- Database Management Systems
-- Web Development
+- Database Management System
 - Software Engineering
 - Git & GitHub
+- Web Development
 
 ---
 
-## 📈 GitHub Stats
+
+# 🛠 Skills
+
+✅ Python
+
+✅ C
+
+✅ C++
+
+✅ SQL
+
+✅ Assembly Language
+
+✅ HTML
+
+✅ CSS
+
+✅ Git & GitHub
+
+✅ Problem Solving
+
+---
+
+# 📂 Featured Projects
+
+💻 Python Projects
+
+⚡ C/C++ Projects
+
+🗄 SQL Database Projects
+
+🌐 HTML & CSS Websites
+
+📚 University Assignments
+
+🚀 Open Source Projects (Coming Soon)
+
+---
+
+# 🎯 Goals for 2026
+
+✅ Master Data Structures & Algorithms
+
+✅ Build Full Stack Projects
+
+✅ Contribute to Open Source
+
+✅ Learn AI & Machine Learning
+
+✅ Become a Professional Software Engineer
+
+---
+
+# 🌐 Connect With Me
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=tayyabaawan731-droid&show_icons=true&theme=tokyonight" height="170">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tayyabaawan731-droid&theme=tokyonight" height="170">
-
-</p>
-
----
-
-## 💻 Most Used Languages
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tayyabaawan731-droid&layout=compact&theme=tokyonight">
+<a href="https://github.com/tayyabaawan731-droid">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </p>
-
----
-
-## 🌟 Skills
-
-✔ Python Programming
-
-✔ C Programming
-
-✔ C++ Programming
-
-✔ SQL & Database Design
-
-✔ Assembly Language
-
-✔ HTML & CSS
-
-✔ Git & GitHub
-
-✔ Problem Solving
-
----
-
-## 📌 Projects
-
-Here are some of the projects you'll find on my GitHub:
-
-- 💻 C++ Projects
-- 🐍 Python Programs
-- 🗄️ Database (SQL) Projects
-- 🌐 HTML & CSS Websites
-- 📚 University Assignments
-- 🚀 Future Open Source Projects
-
----
-
-## 📫 Connect With Me
-
-- GitHub: https://github.com/tayyabaawan731-droid
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+### 💙 Thanks for visiting my profile!
 
-*"Keep Learning • Keep Coding • Keep Growing"* 🚀
+### ⭐ Don't forget to follow me!
+
+<img src="https://readme-jokes.vercel.app/api?theme=tokyonight" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:6C63FF&height=120&section=footer"/>
 
 </div>
